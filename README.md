@@ -26,3 +26,7 @@ Explora el repositorio, haz cambios y abre tu primer Pull Request.
 2. Crea una rama: `git checkout -b mi-mejora`
 3. Haz tus cambios y haz commit: `git commit -m "Añade mi mejora"`
 4. Abre un Pull Request
+
+## Licencia
+
+Este proyecto está bajo la licencia [MIT](https://opensource.org/licenses/MIT).
